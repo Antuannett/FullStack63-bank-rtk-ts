@@ -1,7 +1,8 @@
 import {memo} from "react";
 
 interface BankProps {
-    info: {name: string };
+    info: { name: string }
+
 }
 
 const Bank = ({info}: BankProps) => {
